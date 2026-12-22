@@ -26,7 +26,7 @@ const Index = () => {
                 <LogOut className="h-4 w-4" /> Sign Out
               </Button>
             ) : (
-             <Button variant="default" onClick={() => navigate("/auth")}>Get Started</Button>
+              <Button variant="default" onClick={() => navigate("/auth")}>Get Started</Button>
             )}
           </nav>
         </div>
@@ -34,33 +34,32 @@ const Index = () => {
 
       {/* Hero Section */}
       <section className="relative overflow-hidden">
-        <div 
+        <div
           className="absolute inset-0 opacity-20"
-          style={{ 
+          style={{
             backgroundImage: `url(${heroBanner})`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center'
+            backgroundSize: "cover",
+            backgroundPosition: "center",
           }}
         />
         <div className="relative container mx-auto px-4 py-24 md:py-32">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-              Detecting Cancer Before It Begins
+              Early Biomarker Risk Screening with Explainable AI
             </h2>
             <p className="text-xl md:text-2xl mb-8 text-muted-foreground">
-              AI-powered early detection for pancreatic, colon, and blood cancer. 
-              Privacy-first. Offline-capable. Research-backed.
+              Interpretable ML risk estimation for pancreatic, colon, and blood biomarkers—research prototype (~50–60 users), not a diagnostic tool.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
-                size="lg" 
+              <Button
+                size="lg"
                 className="text-lg px-8 py-6"
                 onClick={() => navigate("/start-test")}
               >
                 Start CANary Scan
               </Button>
-              <Button 
-                size="lg" 
+              <Button
+                size="lg"
                 variant="outline"
                 className="text-lg px-8 py-6"
                 onClick={() => navigate("/my-reports")}
@@ -68,6 +67,9 @@ const Index = () => {
                 View My Reports
               </Button>
             </div>
+            <p className="text-sm text-muted-foreground mt-4">
+              Educational &amp; research screening only; manuscript under revision (not published on arXiv).
+            </p>
           </div>
         </div>
       </section>
@@ -108,7 +110,7 @@ const Index = () => {
           <p className="text-xl text-muted-foreground mb-8">
             Start your CANary scan today and get personalized insights in minutes
           </p>
-          <Button 
+          <Button
             size="lg"
             onClick={() => navigate("/start-test")}
           >
@@ -121,11 +123,11 @@ const Index = () => {
       <footer className="border-t border-border py-8 bg-card">
         <div className="container mx-auto px-4 text-center text-muted-foreground">
           <p className="mb-2">
-            <strong>Disclaimer:</strong> CANary is a research tool for educational purposes. 
+            <strong>Disclaimer:</strong> CANary is a research tool for educational purposes.
             Not a substitute for professional medical diagnosis.
           </p>
           <p>
-            Developed by <span className="text-primary font-semibold">Druhi Sarupria</span> | 
+            Developed by <span className="text-primary font-semibold">Druhi Sarupria</span> |
             A step toward accessible AI healthcare
           </p>
         </div>
